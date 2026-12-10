@@ -87,22 +87,5 @@
   <a href="https://github.com/Eduardo-SOliveira/hexis"><img src="https://img.shields.io/badge/📖_Ver_o_projeto-1f2937?style=for-the-badge" /></a>
 </p>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-## 📊 Estatísticas
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Eduardo-SOliveira&show_icons=true&count_private=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&locale=pt-br" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardo-SOliveira&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&locale=pt-br" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Eduardo-SOliveira&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa&locale=pt_BR" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Eduardo-SOliveira&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=ffffff&area=true&hide_border=true" />
-</p>
-
 <!-- Rodapé animado -->
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b5cf6,50:5b21b6,100:0f0c29&height=120&section=footer" width="100%" />
