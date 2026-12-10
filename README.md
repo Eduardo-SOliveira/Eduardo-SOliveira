@@ -12,7 +12,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://xis.app.br"><img src="https://img.shields.io/badge/H%C3%A9xis-xis.app.br-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://www.roblox.com/games/72923377898895"><img src="https://img.shields.io/badge/Roblox-Punch%20Dominoes-1f2937?style=for-the-badge&logo=roblox&logoColor=white" /></a>
   <img src="https://komarev.com/ghpvc/?username=Eduardo-SOliveira&style=for-the-badge&color=7c3aed&label=VISITAS" />
 </p>
 
@@ -33,7 +32,6 @@ que fiz sozinho do zero. Fora da web, crio jogos no **Roblox**, cuidando de mec�
 economia, interface e modelagem 3D.
 
 - 🧮 Criador do **Héxis**, no ar em [xis.app.br](https://xis.app.br)
-- 🎮 Desenvolvedor do **Punch Dominoes!** no Roblox
 - 🛡️ Ligado em segurança: validação, autenticação e anti-trapaça
 - ⚡ Curiosidade: o nome Héxis vem de Aristóteles
 
@@ -142,40 +140,6 @@ const eduardo = {
   <a href="https://xis.app.br"><img src="https://img.shields.io/badge/🌐_Acessar_o_site-7c3aed?style=for-the-badge" /></a>
   <a href="https://github.com/Eduardo-SOliveira/hexis"><img src="https://img.shields.io/badge/📖_Ver_o_projeto-1f2937?style=for-the-badge" /></a>
 </p>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<!-- ============ OUTROS PROJETOS ============ -->
-## 🎮 Jogos no Roblox
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 👊 Punch Dominoes!
-<img src="https://img.shields.io/badge/status-lan%C3%A7ado-22c55e?style=flat-square" />
-
-Tycoon onde você soca uma fileira gigante de dominós.
-Roleta de mutações, rebirths, pets, eventos com
-multiplicador, ganho offline e plots multiplayer.
-
-<a href="https://www.roblox.com/games/72923377898895"><img src="https://img.shields.io/badge/Jogar_no_Roblox-1f2937?style=for-the-badge&logo=roblox&logoColor=white" /></a>
-
-</td>
-<td width="50%" valign="top">
-
-### 🔵 Ball Sumo
-<img src="https://img.shields.io/badge/status-em_desenvolvimento-f59e0b?style=flat-square" />
-
-Jogo por rodadas em que cada jogador vira uma esfera
-e tenta derrubar os outros da arena, enquanto o
-piso vai caindo aos pedaços.
-
-<img src="https://img.shields.io/badge/Em_breve-1f2937?style=for-the-badge&logo=roblox&logoColor=white" />
-
-</td>
-</tr>
-</table>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
