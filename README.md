@@ -86,59 +86,140 @@ const eduardo = {
 
 <p align="center">
   <a href="https://xis.app.br">
-    <img src="https://raw.githubusercontent.com/Eduardo-SOliveira/hexis/main/img/inicio.png" width="90%" />
+    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1e1b4b,50:6d28d9,100:a78bfa&height=150&section=header&text=%F0%9F%A7%AE%20H%C3%A9xis&fontSize=56&fontColor=ffffff&fontAlignY=46&desc=Matem%C3%A1tica%20que%20se%20aprende%20jogando&descSize=18&descAlignY=76&stroke=c4b5fd&strokeWidth=1" width="100%" />
   </a>
 </p>
 
-<h2 align="center">🧮 Héxis</h2>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=2800&pause=700&color=C4B5FD&center=true&vCenter=true&width=620&height=36&lines=%E2%9A%A1+Quest%C3%B5es+geradas+na+hora;%F0%9F%95%B9%EF%B8%8F+Arcade+com+6+jogos+e+ranking;%F0%9F%93%9D+Simulados+de+ENEM%2C+Vestibular+e+OBMEP;%F0%9F%91%A9%E2%80%8D%F0%9F%8F%AB+Painel+completo+pro+professor;%F0%9F%9B%A1%EF%B8%8F+Pontua%C3%A7%C3%A3o+%C3%A0+prova+de+trapa%C3%A7a" />
+</p>
 
 <p align="center">
-  <i>Plataforma web de jogos e desafios de matemática para alunos e professores.</i>
+  <img src="https://img.shields.io/badge/status-no_ar-22c55e?style=for-the-badge&logo=statuspage&logoColor=white" />
+  <img src="https://img.shields.io/badge/feito-100%25_sozinho-7c3aed?style=for-the-badge&logo=githubsponsors&logoColor=white" />
+  <img src="https://img.shields.io/badge/TCC-2026-1f2937?style=for-the-badge&logo=bookstack&logoColor=c4b5fd" />
 </p>
+
+<p align="center">
+  <a href="https://xis.app.br">
+    <img src="https://raw.githubusercontent.com/Eduardo-SOliveira/hexis/main/img/inicio.png" width="92%" />
+  </a>
+</p>
+
+<table align="center">
+<tr>
+<td align="center" width="140"><h1>6</h1><sub>jogos no Arcade</sub></td>
+<td align="center" width="140"><h1>27</h1><sub>conteúdos de matemática</sub></td>
+<td align="center" width="140"><h1>3</h1><sub>modos de simulado</sub></td>
+<td align="center" width="140"><h1>∞</h1><sub>questões geradas</sub></td>
+</tr>
+</table>
+
+### ✨ O que dá pra fazer
+
+<table>
+<tr>
+<td align="center" width="33%">
+<h3>⚡</h3>
+<b>Jogos rápidos</b><br>
+<sub>Questões geradas na hora, por conteúdo e dificuldade, contra o relógio</sub>
+</td>
+<td align="center" width="33%">
+<h3>🕹️</h3>
+<b>Arcade</b><br>
+<sub>Seis jogos de raciocínio, cada um com recorde e ranking da turma</sub>
+</td>
+<td align="center" width="33%">
+<h3>📝</h3>
+<b>Simulados</b><br>
+<sub>ENEM, Vestibular e OBMEP com gabarito e explicação de cada questão</sub>
+</td>
+</tr>
+<tr>
+<td align="center">
+<h3>🏫</h3>
+<b>Turmas</b><br>
+<sub>O professor cria a turma e os alunos entram com um código</sub>
+</td>
+<td align="center">
+<h3>🎯</h3>
+<b>Desafios</b><br>
+<sub>Montados a partir do banco de questões, com prazo e ranking</sub>
+</td>
+<td align="center">
+<h3>📊</h3>
+<b>Painel do professor</b><br>
+<sub>Desempenho de cada aluno, resultados e estatísticas da turma</sub>
+</td>
+</tr>
+</table>
+
+### 🕹️ Jogos do Arcade
+
+<p align="center">
+  <img src="https://img.shields.io/badge/🌧️_Chuva_de_Números-312e81?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/↕️_Maior_ou_Menor-4c1d95?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/🎯_Alvo_Numérico-5b21b6?style=for-the-badge" />
+  <br>
+  <img src="https://img.shields.io/badge/🟩_Mathle-6d28d9?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/⚖️_Equilibre_a_Balança-7c3aed?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/📍_Batalha_no_Plano-8b5cf6?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Eduardo-SOliveira/hexis/main/img/arcade.png" width="45%" />
+  &nbsp;
+  <img src="https://raw.githubusercontent.com/Eduardo-SOliveira/hexis/main/img/painel-professor.png" width="45%" />
+</p>
+
+### 🔒 Por baixo dos panos
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**🎓 Para o aluno**
-- ⚡ Jogos rápidos com questões geradas na hora
-- 🕹️ **Arcade com 6 jogos** e ranking por turma
-- 📝 Simulados de **ENEM, Vestibular e OBMEP**
-- ⌨️ Teclado matemático e respostas equivalentes
-- 📈 Histórico, estatísticas e ranking da turma
+🛡️ **Anti-trapaça de verdade**<br>
+<sub>Quem conduz as partidas é o servidor. Na Chuva de Números, a API refaz o jogo inteiro a partir das teclas apertadas pra conferir a pontuação.</sub>
+
+🔐 **Respostas em token cifrado**<br>
+<sub>As questões dos jogos rápidos viajam em AES-256-GCM: o aluno não consegue ler a resposta nem reenviar uma questão.</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**👩‍🏫 Para o professor**
-- 🏫 Turmas com código de entrada
-- 🎯 Desafios montados do banco de questões
-- 📊 Painel com o desempenho de cada aluno
-- 🏆 Resultados e ranking de cada desafio
-- 🔐 Painel de administração completo
+🧠 **Respostas equivalentes**<br>
+<sub><code>3/4</code>, <code>0,75</code> e <code>0.75</code> valem a mesma coisa. Polinômios e inequações em qualquer ordem também.</sub>
+
+✅ **Segurança e testes**<br>
+<sub>JWT, bcrypt, controle de acesso por função, Zod, rate limit e testes de integração com PostgreSQL em memória.</sub>
 
 </td>
 </tr>
 </table>
 
+### 🏗️ Arquitetura
+
+```mermaid
+flowchart LR
+    U(["👩‍🎓 Alunos e 👩‍🏫 Professores"]) --> F["🎨 Front-end<br/>React 19 + Tailwind<br/><i>Cloudflare Workers</i>"]
+    F -->|API REST + JWT| A["⚙️ API<br/>Node.js + Express 5<br/><i>Render</i>"]
+    A -->|Drizzle ORM| D[("🐘 PostgreSQL<br/><i>Supabase</i>")]
+    A --> S[("🖼️ Imagens<br/><i>Supabase Storage</i>")]
+
+    classDef roxo fill:#4c1d95,stroke:#a78bfa,color:#ffffff,stroke-width:2px
+    classDef claro fill:#1e1b4b,stroke:#c4b5fd,color:#ffffff,stroke-width:2px
+    class F,A roxo
+    class D,S,U claro
+```
+
 <p align="center">
-  <b>🔒 Destaques técnicos:</b> pontuação do Arcade conferida pelo servidor (anti-trapaça) •
-  questões em token cifrado AES-256-GCM • JWT + bcrypt + controle de acesso por função •
-  testes de integração com PostgreSQL em memória
+  <img src="https://skillicons.dev/icons?i=react,tailwind,vite,nodejs,express,postgres,supabase,cloudflare&theme=dark" />
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React_19-20232a?style=flat-square&logo=react&logoColor=61dafb" />
-  <img src="https://img.shields.io/badge/Node.js-1f2937?style=flat-square&logo=nodedotjs&logoColor=5fa04e" />
-  <img src="https://img.shields.io/badge/Express_5-1f2937?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-1f2937?style=flat-square&logo=postgresql&logoColor=4169e1" />
-  <img src="https://img.shields.io/badge/Tailwind-0f172a?style=flat-square&logo=tailwindcss&logoColor=38bdf8" />
-  <img src="https://img.shields.io/badge/Cloudflare-1f2937?style=flat-square&logo=cloudflare&logoColor=f38020" />
-</p>
-
-<p align="center">
-  <a href="https://xis.app.br"><img src="https://img.shields.io/badge/🌐_Acessar_o_site-7c3aed?style=for-the-badge" /></a>
-  <a href="https://github.com/Eduardo-SOliveira/hexis"><img src="https://img.shields.io/badge/📖_Ver_o_projeto-1f2937?style=for-the-badge" /></a>
+  <a href="https://xis.app.br"><img src="https://img.shields.io/badge/🌐_Acessar_o_Héxis-7c3aed?style=for-the-badge" height="40" /></a>
+  &nbsp;
+  <a href="https://github.com/Eduardo-SOliveira/hexis"><img src="https://img.shields.io/badge/📖_Ver_o_projeto-1f2937?style=for-the-badge" height="40" /></a>
 </p>
 
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
